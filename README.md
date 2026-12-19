@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/himatoli63-code/HasbaLyrics-updates/releases/latest/download/HasbaLyrics.exe">
+  <a href="https://github.com/Hasba19132/HasbaLyrics-updates/releases/latest/download/HasbaLyrics.exe">
     <img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-HasbaLyrics.exe-ff4d6d?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger">
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/himatoli63-code/HasbaLyrics-updates?style=flat-square&color=ff4d6d&label=version" alt="Version">
-  <img src="https://img.shields.io/github/downloads/himatoli63-code/HasbaLyrics-updates/total?style=flat-square&color=b57bff&label=t%C3%A9l%C3%A9chargements" alt="Téléchargements">
+  <img src="https://img.shields.io/github/v/release/Hasba19132/HasbaLyrics-updates?style=flat-square&color=ff4d6d&label=version" alt="Version">
+  <img src="https://img.shields.io/github/downloads/Hasba19132/HasbaLyrics-updates/total?style=flat-square&color=b57bff&label=t%C3%A9l%C3%A9chargements" alt="Téléchargements">
   <img src="https://img.shields.io/badge/Minecraft-Bedrock%20(Windows)-62b47a?style=flat-square" alt="Minecraft Bedrock">
   <img src="https://img.shields.io/badge/Spotify-compatible-1db954?style=flat-square&logo=spotify&logoColor=white" alt="Spotify">
 </p>
@@ -50,7 +50,7 @@ Les paroles peuvent flotter dans le ciel, apparaître en 3D autour de toi pendan
 
 ## 🚀 Installation
 
-1. **Télécharge** [`HasbaLyrics.exe`](https://github.com/himatoli63-code/HasbaLyrics-updates/releases/latest/download/HasbaLyrics.exe)
+1. **Télécharge** [`HasbaLyrics.exe`](https://github.com/Hasba19132/HasbaLyrics-updates/releases/latest/download/HasbaLyrics.exe)
 2. **Lance-le** et colle ta **clé de licence**
 3. Lance ta musique sur **Spotify**, puis clique sur **Lancer Minecraft + HasbaLyrics**
 
